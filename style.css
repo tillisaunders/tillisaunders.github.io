@@ -100,3 +100,12 @@ article img { max-width: 100%; border-radius: 20px; }
 article code { background: var(--white); padding: 1px 6px; border-radius: 6px; }
 
 footer { text-align: center; padding: 30px 0; position: relative; z-index: 1; }
+
+/* Project demos */
+.demos { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin: 12px 0 8px; }
+.demos figure { margin: 0; background: var(--white); border-radius: 20px; padding: 12px 16px 14px; }
+.demos figcaption { font-weight: 500; font-size: .95rem; margin-bottom: 6px; }
+.demos audio { width: 100%; }
+article ul { padding-left: 22px; }
+article li { margin-bottom: 8px; }
+article .tags { margin: 4px 0 16px; }

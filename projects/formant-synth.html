@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formant Synth · Tilli Saunders</title>
+  <meta name="description" content="A robotic formant-synthesis singer with a piano-roll editor, English and Japanese voices, and import from UTAU, OpenUtau, Synthesizer V and Vocaloid.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site"><div class="wrap">
+    <a class="brand" href="../index.html">tilli ✦</a>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../cv.html">CV</a>
+    </nav>
+  </div></header>
+
+  <main class="wrap">
+    <a class="back" href="../projects.html">← All projects</a>
+    <article>
+      <h1>Formant Synth</h1>
+      <p class="meta">2026 · Python, C, DSP, Qt</p>
+      <div class="tags"><span>Formant synthesis</span><span>Python</span><span>Native C DSP</span><span>Desktop app</span></div>
+
+      <p class="lead">A robotic singing synthesizer with a piano-roll editor. It builds a voice from scratch with Klatt-style formant synthesis, with no recorded samples to stitch together.</p>
+
+      <h2>Overview</h2>
+      <p>Formant Synth sings English and Japanese lyrics. Its voicebanks are called <strong>F Synths</strong>, in the same spirit as Vocaloid, UTAU and Synthesizer V voices. There are four voices so far: Sinia V2, Elusi V2, Spiro V2 and Deino V2. You draw notes on a piano roll, type a lyric into each one and press play. It can also open songs that were made in other editors.</p>
+
+      <h2>Hear it</h2>
+      <div class="demos">
+        <figure><figcaption>Sinia V2</figcaption><audio controls preload="none" src="formant-synth/voice-sinia.mp3"></audio></figure>
+        <figure><figcaption>Elusi V2</figcaption><audio controls preload="none" src="formant-synth/voice-elusi.mp3"></audio></figure>
+        <figure><figcaption>English lyrics</figcaption><audio controls preload="none" src="formant-synth/lang-english.mp3"></audio></figure>
+        <figure><figcaption>Japanese lyrics, same romaji</figcaption><audio controls preload="none" src="formant-synth/lang-japanese.mp3"></audio></figure>
+        <figure><figcaption>Auto pitch off</figcaption><audio controls preload="none" src="formant-synth/pitch-flat.mp3"></audio></figure>
+        <figure><figcaption>Auto pitch on</figcaption><audio controls preload="none" src="formant-synth/pitch-auto.mp3"></audio></figure>
+      </div>
+
+      <h2>What it does</h2>
+      <ul>
+        <li><strong>Two languages.</strong> The English voice uses English phonemes. The Japanese setting uses pure five-vowel sounds, a quick tapped r, and shorter stop bursts, and it maps English words onto the nearest Japanese sounds.</li>
+        <li><strong>Natural word joins.</strong> Words link VCV-style, so "get it" becomes "ge-tit" and "far away" becomes "fa-raway" instead of two closed-off words.</li>
+        <li><strong>Pitch editing and auto pitch.</strong> Every note starts flat and in tune. You can bend it by dragging points, or add scoops, overshoots, drift, phrase-end falls and vibrato automatically. Those shapes are based on 3,477 hand-tuned notes from 18 tracks.</li>
+        <li><strong>Phoneme editor.</strong> Each note shows where every phoneme starts, and you can drag the boundaries. Stops keep their burst and only the silence stretches.</li>
+        <li><strong>A parameters panel.</strong> Vibrato, gender (formant shift), breathiness, tension, air, consonant strength and length, and filters, set for the whole song or for single notes.</li>
+        <li><strong>Multi-track.</strong> Each track has its own voice, language, volume and pan.</li>
+        <li><strong>Imports other editors' songs.</strong> It opens OpenUtau (.ustx), UTAU (.ust), Synthesizer V (.svp), Vocaloid (.vpr, .vsqx), MIDI and its own project files, including their pitch curves and vibrato.</li>
+      </ul>
+
+      <h2>How it works</h2>
+      <p>The sound comes from a Klatt-style source-filter model. A glottal source is shaped by a bank of vocal-tract resonances (the formants), with separate noise paths for breath, fricatives and stop bursts. The timing-critical DSP is written in C and called from Python, and the editor and synthesis logic are in Python, about 10,000 lines in all.</p>
+      <p>A few of the pieces I enjoyed most:</p>
+      <ul>
+        <li><strong>Fast re-rendering.</strong> After you stop editing, the song renders in the background. It is split into chunks at rests and inside silent stop closures, never inside a pitched sound. Chunks are cached by content, so an edit re-renders only the one or two it touches. A 3.6 minute, 449-note song renders in about 9 seconds in full and about 1 second after an edit.</li>
+        <li><strong>Tuned against real singing.</strong> I wrote scripts that measure sung clips and fit the synth to them, covering the first three formants of 10 English and 5 Japanese vowels, and the singer's tone.</li>
+        <li><strong>Live code reloading.</strong> The editor watches its own source files. Sound and import code reload in place without losing the song, and window code restarts the app in about two seconds with the song and view restored. A change that doesn't parse is never applied.</li>
+        <li><strong>Packaging.</strong> It ships with an Arch Linux package and a macOS build script.</li>
+      </ul>
+
+      <h2>Limits</h2>
+      <p>It is still a formant synthesizer, so it sounds robotic. That is part of its character, and it's what the project is for.</p>
+    </article>
+  </main>
+
+  <footer><div class="wrap">© 2026 Tilli Saunders</div></footer>
+</body>
+</html>
