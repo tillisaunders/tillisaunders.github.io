@@ -104,7 +104,7 @@
       <ul>
         <li><strong>Fast re-rendering.</strong> After you stop editing, the song renders in the background. It is split into chunks at rests and inside silent stop closures, never inside a pitched sound. Chunks are cached by content, so an edit re-renders only the one or two it touches. A 3.6 minute, 449-note song renders in about 9 seconds in full and about 1 second after an edit.</li>
         <li><strong>Tuned against real singing.</strong> I wrote scripts that measure sung clips and fit the synth to them, covering the first three formants of 10 English and 5 Japanese vowels, and the singer's tone.</li>
-        <li><strong>Live code reloading.</strong> The editor watches its own source files. Sound and import code reload in place without losing the song, and window code restarts the app in about two seconds with the song and view restored. A change that doesn't parse is never applied.</li>
+        <li><strong>Built-in update check.</strong> Help &rarr; Check for updates compares the installed app with its git remote and says whether there is something new, whether you are up to date, or why it could not check. If there is an update, one click opens a terminal that pulls the latest code and rebuilds the package.</li>
         <li><strong>Packaging.</strong> It ships with an Arch Linux package and a macOS build script.</li>
       </ul>
 
