@@ -129,3 +129,12 @@ details.lyrics summary { cursor: pointer; font-weight: 500; }
 .lyric-cols { display: grid; gap: 8px 32px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 .lyric-cols h3 { margin: 14px 0 4px; font-size: 1.05rem; color: var(--pink-d); }
 .lyric-cols p { margin: 0 0 8px; }
+
+/* Card images */
+.card .thumb {
+  display: block; width: calc(100% + 48px); max-width: none; height: auto;
+  margin: -24px -24px 18px; aspect-ratio: 16 / 10; object-fit: cover; object-position: left top;
+}
+.card .thumb.soon { display: grid; place-items: center; background: rgba(255, 255, 255, .55); font-size: .95rem; }
+.card:has(.thumb)::before, .card:has(.thumb)::after { content: none; }
+.card:has(.thumb) h3 { margin-top: 0; }
