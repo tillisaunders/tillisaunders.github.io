@@ -122,3 +122,10 @@ article .tags { margin: 4px 0 16px; }
 .shots img { width: 100%; height: auto; display: block; border-radius: 0; }
 .shots figcaption { font-size: .92rem; margin: 14px 4px 0; }
 @media (max-width: 640px) { .shots { grid-template-columns: 1fr; } }
+
+/* Lyrics */
+details.lyrics { background: var(--white); border-radius: 20px; padding: 12px 20px; margin: 16px 0 8px; }
+details.lyrics summary { cursor: pointer; font-weight: 500; }
+.lyric-cols { display: grid; gap: 8px 32px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.lyric-cols h3 { margin: 14px 0 4px; font-size: 1.05rem; color: var(--pink-d); }
+.lyric-cols p { margin: 0 0 8px; }

@@ -57,24 +57,45 @@
       </div>
 
       <h2>Hear it</h2>
+      <p>Every clip sings <em>Daisy Bell</em> (Harry Dacre, 1892), with the tune taken from a MIDI arrangement. The audio is straight from the synth, with no mixing or effects.</p>
       <div class="demos">
-        <figure><figcaption>Sinia V2</figcaption><audio controls preload="none" src="formant-synth/voice-sinia.mp3"></audio></figure>
-        <figure><figcaption>Elusi V2</figcaption><audio controls preload="none" src="formant-synth/voice-elusi.mp3"></audio></figure>
-        <figure><figcaption>English lyrics</figcaption><audio controls preload="none" src="formant-synth/lang-english.mp3"></audio></figure>
-        <figure><figcaption>Japanese lyrics, same romaji</figcaption><audio controls preload="none" src="formant-synth/lang-japanese.mp3"></audio></figure>
-        <figure><figcaption>Auto pitch off</figcaption><audio controls preload="none" src="formant-synth/pitch-flat.mp3"></audio></figure>
-        <figure><figcaption>Auto pitch on</figcaption><audio controls preload="none" src="formant-synth/pitch-auto.mp3"></audio></figure>
+        <figure><figcaption>Sinia V2</figcaption><audio controls preload="none" src="formant-synth/daisy-sinia.mp3"></audio></figure>
+        <figure><figcaption>Elusi V2</figcaption><audio controls preload="none" src="formant-synth/daisy-elusi.mp3"></audio></figure>
+        <figure><figcaption>Daisy Bell (ENG)</figcaption><audio controls preload="none" src="formant-synth/daisy-eng.mp3"></audio></figure>
+        <figure><figcaption>Daisy Bell (JPN)</figcaption><audio controls preload="none" src="formant-synth/daisy-jpn.mp3"></audio></figure>
+        <figure><figcaption>Auto pitch off</figcaption><audio controls preload="none" src="formant-synth/daisy-pitch-off.mp3"></audio></figure>
+        <figure><figcaption>Auto pitch on</figcaption><audio controls preload="none" src="formant-synth/daisy-pitch-on.mp3"></audio></figure>
       </div>
+      <p class="meta">Sinia and Elusi sing in English. The ENG and JPN clips are both Deino V2, the same notes with English or Japanese lyrics. The two auto pitch clips are Spiro V2, sung two octaves below the written tune to fit its range, and identical apart from auto pitch. Auto pitch is on in all the other clips.</p>
+      <details class="lyrics">
+        <summary>Lyrics used</summary>
+        <div class="lyric-cols">
+          <div>
+            <h3>English</h3>
+            <p>Daisy, Daisy,<br>Give me your answer, do!<br>I'm half crazy,<br>All for the love of you!<br>It won't be a stylish marriage,<br>I can't afford a carriage,<br>But you'll look sweet upon the seat<br>Of a bicycle built for two!</p>
+          </div>
+          <div>
+            <h3>Japanese</h3>
+            <p lang="ja">デイジー デイジー<br>こたえてよお<br>こころは<br>あなたのもの<br>ぜいたくは むりだ<br>ばしゃは かえない<br>でも きみは すてき<br>ふたりの じてんしゃ</p>
+            <p class="meta">An original singable adaptation I wrote for this demo, not an established translation: one Japanese syllable per note, matching the meaning only loosely. Roughly: "Daisy, Daisy, answer me. My heart is yours. No luxury, I can't buy a carriage, but you look wonderful on our bicycle for two."</p>
+          </div>
+        </div>
+      </details>
 
       <h2>What it does</h2>
       <ul>
-        <li><strong>Two languages.</strong> The English voice uses English phonemes. The Japanese setting uses pure five-vowel sounds, a quick tapped r, and shorter stop bursts, and it maps English words onto the nearest Japanese sounds.</li>
-        <li><strong>Natural word joins.</strong> Words link VCV-style, so "get it" becomes "ge-tit" and "far away" becomes "fa-raway" instead of two closed-off words.</li>
-        <li><strong>Pitch editing and auto pitch.</strong> Every note starts flat and in tune. You can bend it by dragging points, or add scoops, overshoots, drift, phrase-end falls and vibrato automatically. Those shapes are based on 3,477 hand-tuned notes from 18 tracks.</li>
-        <li><strong>Phoneme editor.</strong> Each note shows where every phoneme starts, and you can drag the boundaries. Stops keep their burst and only the silence stretches.</li>
-        <li><strong>A parameters panel.</strong> Vibrato, gender (formant shift), breathiness, tension, air, consonant strength and length, and filters, set for the whole song or for single notes.</li>
-        <li><strong>Multi-track.</strong> Each track has its own voice, language, volume and pan.</li>
-        <li><strong>Imports other editors' songs.</strong> It opens OpenUtau (.ustx), UTAU (.ust), Synthesizer V (.svp), Vocaloid (.vpr, .vsqx), MIDI and its own project files, including their pitch curves and vibrato.</li>
+        <li><strong>Sings in English and Japanese.</strong> You choose the language for each track. English uses English sounds. Japanese uses the five pure Japanese vowels, a quick tapped r and softer p/t/k, and turns English words into the nearest Japanese sounds (for example "l" becomes "r"). Kana lyrics are always read as Japanese, and opening a song with romaji or kana lyrics switches to Japanese automatically.</li>
+        <li><strong>Four built-in voices.</strong> Sinia V2, Elusi V2, Spiro V2 and Deino V2 (called F Synths), each with its own tone and range. A voice browser lists them with suggested ranges, tempos and genres.</li>
+        <li><strong>Draw and type.</strong> Draw notes on a piano roll and double-click a note to type its lyric. Lyric shortcuts include <code>+</code> to hold the previous syllable, <code>hel-lo</code> to split a word by hand, and <code>{k ae t}</code> to sing exact phonemes. You can also set the lyrics for many notes at once, and convert between romaji and hiragana. Click a piano key to hear that note in the current voice.</li>
+        <li><strong>Joins words smoothly.</strong> In English, a word ending in a consonant carries it into a following vowel ("get it" sounds like "ge-tit"). A dropped r comes back before a vowel ("far away" becomes "fa-raway"), and a short w or y glide links two vowels ("go on" becomes "go-won"). The pitch also slides into the next note across the consonant instead of jumping.</li>
+        <li><strong>Pitch tool.</strong> Every note starts as a flat line at its own pitch, so a note you haven't touched is exactly in tune. Click the line to add a point, drag a point to bend the pitch, and right-click a point to remove it.</li>
+        <li><strong>Auto pitch.</strong> One command adds natural movement to the selected notes, or to every note if none is selected: a scoop into notes after a rest, a small overshoot on leaps, slow drift on held notes, a small fall at the end of phrases, and vibrato on notes longer than 0.6 seconds. The shapes come from measuring 3,477 hand-tuned notes across 18 tracks. The result is ordinary pitch points that you can keep editing or undo.</li>
+        <li><strong>Phoneme editor.</strong> Under each note, a strip shows every sound it is made of, with a line where each one starts. Drag a line to move it, and the neighbouring sound gets longer or shorter. Stops such as p, t and k keep their burst and only the silence before them stretches. Double-click a line to put it back.</li>
+        <li><strong>Tone controls.</strong> The parameters panel covers vibrato (length, period, depth, fade in and out), gender (shifts all the formants up or down by up to about a minor third), breathiness, tension, voice air, formant bandwidth, consonant strength and length, stop bursts, velocity, high-pass and low-pass filters, glottal stops (English only) and pitch sensitivity. Each one can be set for a whole track or for selected notes only.</li>
+        <li><strong>Vocal Modes.</strong> Four presets (Sweet, Dark, Soft and Solid) set several tone controls at once. You can compare them with an A/B preview, or draw a blend lane that crossfades a track between two modes as the song goes on.</li>
+        <li><strong>Multi-track.</strong> Each track has its own voice, language, volume, pan, mute and solo buttons, and parameters. Notes from the other tracks show faintly behind the track you are editing. A song stays mono until you pan a track, and then it renders in stereo.</li>
+        <li><strong>Opens songs from other editors.</strong> It reads OpenUtau (.ustx), UTAU (.ust), Synthesizer V (.svp), Vocaloid 5 (.vpr), Vocaloid 3/4 (.vsqx) and MIDI files, plus its own project files. Notes, lyrics, tempo changes, pitch curves and vibrato come across. A file with several tracks lets you pick which ones to open.</li>
+        <li><strong>Exports.</strong> Save the mix as a WAV, save one WAV per track (stems) that line up in a DAW, or export the notes as MIDI.</li>
       </ul>
 
       <h2>How it works</h2>
