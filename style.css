@@ -138,3 +138,8 @@ details.lyrics summary { cursor: pointer; font-weight: 500; }
 .card .thumb.soon { display: grid; place-items: center; background: rgba(255, 255, 255, .55); font-size: .95rem; }
 .card:has(.thumb)::before, .card:has(.thumb)::after { content: none; }
 .card:has(.thumb) h3 { margin-top: 0; }
+
+/* CV groups */
+.cv-entry h4 { margin: 14px 0 0; font-size: 1rem; color: var(--pink-d); }
+.cv-entry p { margin: 4px 0 0; }
+.skill-group { margin: 14px 0 6px; font-size: 1.05rem; }
