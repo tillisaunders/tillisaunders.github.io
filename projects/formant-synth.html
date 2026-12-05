@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Formant Synth · Tilli Saunders</title>
-  <meta name="description" content="A robotic formant-synthesis singer with a piano-roll editor, English and Japanese voices, and import from UTAU, OpenUtau, Synthesizer V and Vocaloid.">
+  <meta name="description" content="A robotic formant-synthesis singer with a piano-roll editor that sings English, Japanese, Korean and Mandarin, and opens UTAU, OpenUtau, Synthesizer V and Vocaloid songs.">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css">
@@ -29,7 +29,7 @@
       <p class="lead">A robotic singing synthesizer with a piano-roll editor. It builds a voice from scratch with Klatt-style formant synthesis, with no recorded samples to stitch together.</p>
 
       <h2>Overview</h2>
-      <p>Formant Synth sings English and Japanese lyrics. Its voicebanks are called <strong>F Synths</strong>, in the same spirit as Vocaloid, UTAU and Synthesizer V voices. There are four voices so far: Sinia V2, Elusi V2, Spiro V2 and Deino V2. You draw notes on a piano roll, type a lyric into each one and press play. It can also open songs that were made in other editors.</p>
+      <p>Formant Synth sings English, Japanese, Korean and Mandarin lyrics. Its voicebanks are called <strong>F Synths</strong>, in the same spirit as Vocaloid, UTAU and Synthesizer V voices. There are four voices so far: Juno V2, Sable V2, Atlas V2 and Pip V2. You draw notes on a piano roll, type a lyric into each one and press play. It can also open songs that were made in other editors, and play your vocals over a backing track.</p>
 
       <h2>A look inside</h2>
       <p>Screenshots of the editor itself. Click any image to see it full size.</p>
@@ -39,15 +39,15 @@
           <figcaption><strong>The editor.</strong> Tracks on top, the piano roll with lyrics and pitch curves in the middle, the phoneme lane underneath, and the parameters panel on the right.</figcaption>
         </figure>
         <figure>
-          <a href="formant-synth/ui-phoneme-lane.png"><img src="formant-synth/ui-phoneme-lane.png" width="868" height="530" loading="lazy" alt="Close-up of the piano roll with the phoneme lane below it. Each note has labelled phonemes with a pink line marking where each one starts."></a>
+          <a href="formant-synth/ui-phoneme-lane.png"><img src="formant-synth/ui-phoneme-lane.png" width="860" height="502" loading="lazy" alt="Close-up of the piano roll with the phoneme lane below it. Each note has labelled phonemes with a pink line marking where each one starts."></a>
           <figcaption><strong>Phoneme editor.</strong> Every sound in every note has a start line you can drag.</figcaption>
         </figure>
         <figure>
-          <a href="formant-synth/ui-voices.png"><img src="formant-synth/ui-voices.png" width="560" height="640" loading="lazy" alt="The Choose a voice dialog listing the four F Synth voices, Sinia V2, Elusi V2, Spiro V2 and Deino V2, each with a description, range and suggested tempo and genre."></a>
+          <a href="formant-synth/ui-voices.png"><img src="formant-synth/ui-voices.png" width="560" height="640" loading="lazy" alt="The Choose a voice dialog listing the four F Synth voices, Juno V2, Sable V2, Atlas V2 and Pip V2, each with a description, range and suggested tempo and genre."></a>
           <figcaption><strong>Voice browser.</strong> Each voice has a description, a suggested range and a tempo and genre to start from.</figcaption>
         </figure>
         <figure class="wide">
-          <a href="formant-synth/ui-multitrack.png"><img src="formant-synth/ui-multitrack.png" width="1280" height="820" loading="lazy" alt="The editor with two tracks, Lead and Bass, each with its own voice, mute and solo buttons, volume slider and pan knob. The other track's notes show faintly behind the open one."></a>
+          <a href="formant-synth/ui-multitrack.png"><img src="formant-synth/ui-multitrack.png" width="1280" height="820" loading="lazy" alt="The editor with two tracks, Lead and Harmony, each with its own voice, mute and solo buttons, volume slider and pan knob. The other track's notes show faintly behind the open one."></a>
           <figcaption><strong>Multi-track.</strong> Each track has its own voice, volume and pan. The other tracks' notes show faintly behind the one you're editing.</figcaption>
         </figure>
         <figure class="wide">
@@ -59,14 +59,14 @@
       <h2>Hear it</h2>
       <p>Every clip sings <em>Daisy Bell</em> (Harry Dacre, 1892), with the tune taken from a MIDI arrangement that is quantised to a half-beat grid, so each syllable lasts until the next one starts and the lines flow. The audio is straight from the synth, with no mixing or effects.</p>
       <div class="demos">
-        <figure><figcaption>Sinia V2</figcaption><audio controls preload="none" src="formant-synth/daisy-sinia.mp3"></audio></figure>
-        <figure><figcaption>Elusi V2</figcaption><audio controls preload="none" src="formant-synth/daisy-elusi.mp3"></audio></figure>
+        <figure><figcaption>Juno V2</figcaption><audio controls preload="none" src="formant-synth/daisy-juno.mp3"></audio></figure>
+        <figure><figcaption>Sable V2</figcaption><audio controls preload="none" src="formant-synth/daisy-sable.mp3"></audio></figure>
         <figure><figcaption>Daisy Bell (ENG)</figcaption><audio controls preload="none" src="formant-synth/daisy-eng.mp3"></audio></figure>
         <figure><figcaption>Daisy Bell (JPN)</figcaption><audio controls preload="none" src="formant-synth/daisy-jpn.mp3"></audio></figure>
         <figure><figcaption>Auto pitch off</figcaption><audio controls preload="none" src="formant-synth/daisy-pitch-off.mp3"></audio></figure>
         <figure><figcaption>Auto pitch on</figcaption><audio controls preload="none" src="formant-synth/daisy-pitch-on.mp3"></audio></figure>
       </div>
-      <p class="meta">Sinia and Elusi sing in English. The ENG and JPN clips are both Deino V2, the same notes with English or Japanese lyrics. The two auto pitch clips are Spiro V2, sung two octaves below the written tune to fit its range, and identical apart from auto pitch. Auto pitch is on in all the other clips.</p>
+      <p class="meta">Juno and Sable sing in English. The ENG and JPN clips are both Pip V2, the same notes with English or Japanese lyrics. The two auto pitch clips are Atlas V2, sung two octaves below the written tune to fit its range, and identical apart from auto pitch. Auto pitch (the "Natural" preset) is on in all the other clips.</p>
       <details class="lyrics">
         <summary>Lyrics used</summary>
         <div class="lyric-cols">
@@ -84,32 +84,33 @@
 
       <h2>What it does</h2>
       <ul>
-        <li><strong>Sings in English and Japanese.</strong> You choose the language for each track. English uses English sounds. Japanese uses the five pure Japanese vowels, a quick tapped r and softer p/t/k, and turns English words into the nearest Japanese sounds (for example "l" becomes "r"). Kana lyrics are always read as Japanese, and opening a song with romaji or kana lyrics switches to Japanese automatically.</li>
-        <li><strong>Four built-in voices.</strong> Sinia V2, Elusi V2, Spiro V2 and Deino V2 (called F Synths), each with its own tone and range. A voice browser lists them with suggested ranges, tempos and genres.</li>
-        <li><strong>Draw and type.</strong> Draw notes on a piano roll and double-click a note to type its lyric. Lyric shortcuts include <code>+</code> to hold the previous syllable, <code>hel-lo</code> to split a word by hand, and <code>{k ae t}</code> to sing exact phonemes. You can also set the lyrics for many notes at once, and convert between romaji and hiragana. Click a piano key to hear that note in the current voice.</li>
-        <li><strong>Joins words smoothly.</strong> In English, a word ending in a consonant carries it into a following vowel ("get it" sounds like "ge-tit"). A dropped r comes back before a vowel ("far away" becomes "fa-raway"), and a short w or y glide links two vowels ("go on" becomes "go-won"). The pitch also slides into the next note across the consonant instead of jumping.</li>
+        <li><strong>Sings in four languages.</strong> English, Japanese, Korean and Mandarin. Each word's spelling decides its language, so one track can mix them: kana is Japanese, Hangul is Korean, pinyin with a tone number (<code>ni3 hao3</code>) is Mandarin, and other Latin text is English.</li>
+        <li><strong>Four built-in voices.</strong> Juno V2 (bright and youthful), Sable V2 (husky and mature), Atlas V2 (deep male) and Pip V2 (soft, childlike boy). Juno sings English with a British accent and the others with an American one. A voice browser lists them with suggested ranges, tempos and genres.</li>
+        <li><strong>Draw and type.</strong> Draw notes on a piano roll and double-click a note to type its lyric. Enter moves on to the next note, and extra words spill into the notes that follow. <code>+</code> sings the next syllable of a word, <code>-</code> holds the last one, <code>{k ae t}</code> sings exact sounds, and a repeated vowel is held as one long note. Click a piano key to hear it in the current voice.</li>
+        <li><strong>Joins sounds smoothly.</strong> Vowels bend towards the consonants next to them. In English, a final consonant carries into a following vowel ("get it" sounds like "ge-tit") and short glides link two vowels ("go on" becomes "go-won"). Phrases fade in and out around rests.</li>
         <li><strong>Pitch tool.</strong> Every note starts as a flat line at its own pitch, so a note you haven't touched is exactly in tune. Click the line to add a point, drag a point to bend the pitch, and right-click a point to remove it.</li>
-        <li><strong>Auto pitch.</strong> One command adds natural movement to the selected notes, or to every note if none is selected: a scoop into notes after a rest, a small overshoot on leaps, slow drift on held notes, a small fall at the end of phrases, and vibrato on notes longer than 0.6 seconds. The shapes come from measuring 3,477 hand-tuned notes across 18 tracks. The result is ordinary pitch points that you can keep editing or undo.</li>
-        <li><strong>Phoneme editor.</strong> Under each note, a strip shows every sound it is made of, with a line where each one starts. Drag a line to move it, and the neighbouring sound gets longer or shorter. Stops such as p, t and k keep their burst and only the silence before them stretches. Double-click a line to put it back.</li>
-        <li><strong>Tone controls.</strong> The parameters panel covers vibrato (length, period, depth, fade in and out), gender (shifts all the formants up or down by up to about a minor third), breathiness, tension, voice air, formant bandwidth, consonant strength and length, stop bursts, velocity, high-pass and low-pass filters, glottal stops (English only) and pitch sensitivity. Each one can be set for a whole track or for selected notes only.</li>
-        <li><strong>Vocal Modes.</strong> Four presets (Sweet, Dark, Soft and Solid) set several tone controls at once. You can compare them with an A/B preview, or draw a blend lane that crossfades a track between two modes as the song goes on.</li>
-        <li><strong>Multi-track.</strong> Each track has its own voice, language, volume, pan, mute and solo buttons, and parameters. Notes from the other tracks show faintly behind the track you are editing. A song stays mono until you pan a track, and then it renders in stereo.</li>
-        <li><strong>Opens songs from other editors.</strong> It reads OpenUtau (.ustx), UTAU (.ust), Synthesizer V (.svp), Vocaloid 5 (.vpr), Vocaloid 3/4 (.vsqx) and MIDI files, plus its own project files. Notes, lyrics, tempo changes, pitch curves and vibrato come across. A file with several tracks lets you pick which ones to open.</li>
+        <li><strong>Auto pitch.</strong> Adds scoops, small overshoots on leaps, drift on held notes, phrase-end movement and vibrato to the selected notes or the whole song. Pick Subtle, Natural or Expressive, or set the bend strength, vibrato strength and "skill" (vocal flips and runs) yourself. The result is ordinary pitch points that you can keep editing or undo.</li>
+        <li><strong>Phoneme editor.</strong> Under each note, a strip shows every sound it is made of. Drag a line to change where a sound starts, or double-click a label to swap that sound for another one.</li>
+        <li><strong>Tone controls.</strong> Vibrato, gender, breathiness, tension, voice air, formant bandwidth, consonant strength and length, stop bursts, velocity, high-pass and low-pass filters, glottal stops, "T as glottal stop" and pitch sensitivity. Set them for a whole track or, for most, for selected notes only.</li>
+        <li><strong>Vocal Modes.</strong> Four presets (Sweet, Dark, Soft and Solid) set several tone controls at once. You can compare them with an A/B preview, or draw a blend lane that crossfades between two modes as the song goes on.</li>
+        <li><strong>Multi-track, with backing audio.</strong> Each vocal track has its own voice, volume, pan, mute, solo and parameters. You can also add an instrumental (such as an MP3 or WAV) as an audio track. Notes from other vocal tracks show faintly behind the one you are editing.</li>
+        <li><strong>Scripts.</strong> Create a harmony at a chosen interval, close small gaps between notes, and convert lyrics between romaji, hiragana and Hangeul.</li>
+        <li><strong>Opens songs from other editors.</strong> OpenUtau (.ustx), UTAU (.ust), Synthesizer V (.svp), Vocaloid 3 to 5 (.vsqx, .vpr), older Vocaloid projects saved as .mid, ordinary MIDI and its own project files. For several common English UTAU voicebank styles (CVVC, ARPAsing and VCCV) it works the real sounds back out of the aliases.</li>
         <li><strong>Exports.</strong> Save the mix as a WAV, save one WAV per track (stems) that line up in a DAW, or export the notes as MIDI.</li>
       </ul>
 
       <h2>How it works</h2>
-      <p>The sound comes from a Klatt-style source-filter model. A glottal source is shaped by a bank of vocal-tract resonances (the formants), with separate noise paths for breath, fricatives and stop bursts. The timing-critical DSP is written in C and called from Python, and the editor and synthesis logic are in Python, about 10,000 lines in all.</p>
+      <p>The sound comes from a Klatt-style source-filter model. A glottal source (modelled on the LF pulse) is shaped by a bank of vocal-tract resonances (the formants), with separate noise paths for breath, fricatives and stop bursts. The timing-critical DSP is written in C and called from Python, and the editor and synthesis logic are in Python, about 12,000 lines in all.</p>
       <p>A few of the pieces I enjoyed most:</p>
       <ul>
         <li><strong>Fast re-rendering.</strong> After you stop editing, the song renders in the background. It is split into chunks at rests and inside silent stop closures, never inside a pitched sound. Chunks are cached by content, so an edit re-renders only the one or two it touches. A 3.6 minute, 449-note song renders in about 9 seconds in full and about 1 second after an edit.</li>
-        <li><strong>Tuned against real singing.</strong> I wrote scripts that measure sung clips and fit the synth to them, covering the first three formants of 10 English and 5 Japanese vowels, and the singer's tone.</li>
-        <li><strong>Built-in update check.</strong> Help &rarr; Check for updates compares the installed app with its git remote and says whether there is something new, whether you are up to date, or why it could not check. If there is an update, one click opens a terminal that pulls the latest code and rebuilds the package.</li>
+        <li><strong>Measured, not guessed.</strong> Auto pitch's scoops and drift are based on 3,477 hand-tuned notes from 18 vocal tracks, and its vibrato and phrase endings were re-measured from recorded singing.</li>
+        <li><strong>Built-in updates.</strong> The app checks its git remote at startup, and from Help &rarr; Check for updates. If there is something new, one click opens a terminal that pulls the latest code and rebuilds the package.</li>
         <li><strong>Packaging.</strong> It ships with an Arch Linux package and a macOS build script.</li>
       </ul>
 
       <h2>Limits</h2>
-      <p>It is still a formant synthesizer, so it sounds robotic. That is part of its character, and it's what the project is for.</p>
+      <p>It is still a formant synthesizer, so it sounds robotic. That is part of its character, and it's what the project is for. Korean and Mandarin are newer and are a starting point: their sounds are built from published descriptions of each language, and haven't been checked by a native speaker.</p>
     </article>
   </main>
 
