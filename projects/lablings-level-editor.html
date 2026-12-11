@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lablings Level Editor · Tilli Saunders</title>
+  <meta name="description" content="A browser-based tile map editor for Lablings, my pixel-art creature collector, that saves straight into the Godot project and turns each map into a real Godot scene.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site"><div class="wrap">
+    <a class="brand" href="../index.html">Tilli Netta Saunders✦</a>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../projects.html" aria-current="page" hidden>Vibe Coding Projects</a>
+      <a href="../cv.html">CV</a>
+    </nav>
+  </div></header>
+
+  <main class="wrap">
+    <a class="back" href="../index.html#projects">← All vibe coding projects</a>
+    <article>
+      <h1>Lablings Level Editor</h1>
+      <p class="meta">2026 · JavaScript, Python, Godot</p>
+      <div class="tags"><span>Level design</span><span>Tools</span><span>Tilemaps</span><span>Godot</span></div>
+
+      <p class="lead">A level editor and tilemap editor for Lablings, my 2D pixel-art creature collector made in Godot. I paint maps in the browser, and they are saved straight into the game project and built into real Godot scenes.</p>
+
+      <h2>Overview</h2>
+      <p>Lablings needed a lot of maps: a town, roads and lanes, a farm, a beach, a forest, and interiors for the lab, shops and civic buildings. Placing every tile by hand in Godot was slow, so I built my own editor to make the maps myself, the way a level designer would want to work. It runs as a single web page with the game's real art built in. You pick a map, choose a tile, prop or building from the palette and paint. Terrain edges and corners sort themselves out, and every change saves into the Godot project about half a second later.</p>
+
+      <h2>A look inside</h2>
+      <p>Screenshots of the editor with the demo maps I built to test it. Click any image to see it full size.</p>
+      <div class="shots even">
+        <figure class="wide">
+          <a href="lablings-level-editor/editor-village.png"><img src="lablings-level-editor/editor-village.png" width="1440" height="900" loading="lazy" alt="The level editor showing the Village Green demo map: houses around a fountain plaza, a road with buses, a river, and a forest border. On the left are the map list, the layer list and the terrain palette, and the tools run along the top."></a>
+          <figcaption><strong>The editor.</strong> Tools along the top, maps, layers and the palette on the left, and the map on a 32 pixel grid.</figcaption>
+        </figure>
+        <figure class="wide">
+          <a href="lablings-level-editor/godot-village.png"><img src="lablings-level-editor/godot-village.png" width="960" height="540" loading="lazy" alt="The same Village Green map rendered in the Godot game, with lighting, lamp glows and shadows."></a>
+          <figcaption><strong>The same map in Godot.</strong> The Village Green after it was built into a Godot scene and rendered by the game.</figcaption>
+        </figure>
+        <figure class="wide">
+          <a href="lablings-level-editor/editor-interior.png"><img src="lablings-level-editor/editor-interior.png" width="1440" height="900" loading="lazy" alt="The editor showing the Cottage Home interior: a living room with a fireplace and green rug, a tiled kitchen, two bedrooms and a games room, with the Interior palette of floors and walls open."></a>
+          <figcaption><strong>Interiors.</strong> Rooms are built from floors, walls, rugs and furniture, each on its own layer, so walls and rugs never get painted over by mistake.</figcaption>
+        </figure>
+        <figure>
+          <a href="lablings-level-editor/map-check.png"><img src="lablings-level-editor/map-check.png" width="1440" height="900" loading="lazy" alt="The Map check dialog for the Hillside Farm demo, reporting that 66 walkable tiles cannot be reached from the Start point and that a barrel overlaps some crates."></a>
+          <figcaption><strong>Map check.</strong> Finds places the player can't reach and objects that overlap, before anything goes into the game.</figcaption>
+        </figure>
+        <figure>
+          <a href="lablings-level-editor/user-guide.png"><img src="lablings-level-editor/user-guide.png" width="1440" height="900" loading="lazy" alt="The editor's built-in user guide, showing the Quick start steps and a table of tools and their keyboard shortcuts."></a>
+          <figcaption><strong>User guide.</strong> A built-in guide covering every tool, shortcut and step from painting to playing.</figcaption>
+        </figure>
+      </div>
+
+      <h2>What it does</h2>
+      <ul>
+        <li><strong>Paints with the game's real art.</strong> The palette holds the game's own tiles, props and buildings, sorted into tabs: Ground, Crossings, Fences, Nature, Decor, Interior, Buildings, Collision and Events. Each item knows which layer it belongs on, so you never have to switch layers before placing something.</li>
+        <li><strong>Autotiling.</strong> Grass, water, shorelines, cliffs, paths, plazas, farm soil, forest borders and fences all pick their own edges, corners and junctions as you paint. Forest borders in different seasons blend into each other with straight transitions.</li>
+        <li><strong>Drawing tools.</strong> Pencil, rectangle, ellipse, bucket fill, eraser and pick, plus undo and redo. Dragging a fence with the rectangle tool builds a whole enclosure, and gates turn to face along the fence.</li>
+        <li><strong>Level design shortcuts.</strong> The Room tool drags out a floor with its walls in one go, and the Cliff tool makes a raised plateau with its cliff face (and stairs if you hold Ctrl). Scatter sprinkles trees, bushes, rocks or flowers without landing on water or on other objects.</li>
+        <li><strong>Copy, paste and stamps.</strong> Box-select part of a map, copy it, flip it and paste it anywhere. Save a selection as a named stamp, such as a house with its fence and plant pots, to reuse on any map.</li>
+        <li><strong>Layers.</strong> Ground, plus locked layers for stairs, ramps and bridges that sit over cliffs and water, then nature, decorations, buildings, collision and markers. You can add, rename, reorder and hide terrain layers.</li>
+        <li><strong>Collision you can see.</strong> A red overlay shows what is solid. Trees, buildings and props block only at their base, the same as in the game, and you can paint Blocked or Walkable to override any tile.</li>
+        <li><strong>Events and doors.</strong> Place portals between maps, building doors, spawn points and wild creature spots, and set where each one leads.</li>
+        <li><strong>Player for scale.</strong> Show the game's character at its real size anywhere on the map, to judge doorways, furniture and room sizes. It is never saved into the map.</li>
+        <li><strong>Map check.</strong> One button looks for a missing Start point, doors and exits the player can't reach, areas walled off by water, fences or closed gates (shown in orange), overlapping props, props standing in water and buildings without a door.</li>
+        <li><strong>Resize and crop.</strong> Grow or shrink a map from any corner or edge, or crop it down to what you have built.</li>
+      </ul>
+
+      <h2>How it gets into the game</h2>
+      <p>The editor is one self-contained HTML file. A Python script builds it from a template and cuts the game's sprites out of the project, so new art shows up after a rebuild. The editor then saves each map into the Godot project as JSON, along with a picture of its ground.</p>
+      <ul>
+        <li><strong>Real Godot scenes.</strong> A Godot script turns each map into a normal scene, with tile map layers, props, doors, spawn points and collision, which can also be opened and edited in Godot itself. The tiles use a Godot tileset with terrain sets, so Godot's own terrain brush works on them too.</li>
+        <li><strong>Round trip.</strong> Changes made in Godot can be read back into the editor. On the demo maps, the ground, layers, objects, fences, markers and collision came back identical.</li>
+        <li><strong>Live preview.</strong> While the game is running from Godot, a map can rebuild itself in place about a second after each save, without moving the player.</li>
+        <li><strong>Art from other workstreams.</strong> New tile sets can be added by dropping in a picture and a short manifest entry, with no editor code. That let new art (bridges, season transitions, hedges, carpets, shop props) flow straight into the editor as it was made.</li>
+        <li><strong>Demo maps as tests.</strong> Six demo maps (three outdoor areas and three interiors) use as many different tiles and props as possible. Automated tests build them in Godot and check that nothing fails.</li>
+      </ul>
+      <p>It is about 3,000 lines of JavaScript, Python and GDScript in all.</p>
+    </article>
+  </main>
+
+  <footer><div class="wrap">© 2026 Tilli Saunders</div></footer>
+</body>
+</html>
