@@ -111,7 +111,8 @@ article li { margin-bottom: 8px; }
 article .tags { margin: 4px 0 16px; }
 
 /* Project screenshots */
-.shots { display: grid; gap: 22px; grid-template-columns: 1fr 1fr; margin: 18px 0 8px; align-items: start; }
+/* Column widths follow the two half-width shots' aspect ratios (860x502 and 560x640), so they come out the same height */
+.shots { display: grid; gap: 22px; grid-template-columns: 1.713fr 0.875fr; margin: 18px 0 8px; align-items: start; }
 .shots figure { margin: 0; }
 .shots .wide { grid-column: 1 / -1; }
 .shots a { display: block; line-height: 0; border-radius: 18px; overflow: hidden; box-shadow: 8px 8px 0 var(--lilac); transition: transform .2s; }
