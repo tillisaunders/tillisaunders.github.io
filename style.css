@@ -147,3 +147,22 @@ details.lyrics summary { cursor: pointer; font-weight: 500; }
 /* Shot grid with two equal columns, for pages whose half-width shots share one shape */
 .shots.even { grid-template-columns: 1fr 1fr; }
 @media (max-width: 640px) { .shots.even { grid-template-columns: 1fr; } }
+
+/* Homepage: short intro, projects first */
+.home-page .wrap { max-width: 1040px; }
+.intro p { margin: 0; max-width: 700px; font-size: 1.05em; }
+.home-page h1 { margin-top: 14px; }
+.home-page h2 { margin-top: 40px; }
+.pgrid { display: grid; gap: 28px; margin: 20px 0 20px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.pcard {
+  display: block; border-radius: 28px; padding: 22px 22px 18px; color: var(--navy);
+  text-decoration: none; background: var(--teal); transition: transform .2s;
+}
+.pcard.lilac { background: var(--lilac); }
+.pcard:hover { transform: rotate(-1deg) scale(1.02); }
+.pcard img {
+  display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 8px 8px 0 var(--navy);
+}
+.pcard h3 { margin: 22px 0 2px; font-size: 1.5em; }
+.pcard p { margin: 0 0 12px; font-size: .95em; }
+.pcard .tags { margin-top: 4px; }

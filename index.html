@@ -9,7 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="home-page">
   <header class="site"><div class="wrap">
     <a class="brand" href="index.html">Tilli Netta Saunders✦</a>
     <nav>
@@ -20,17 +20,26 @@
   </div></header>
 
   <main class="wrap">
-    <span class="tag">Level Designer</span>
-    <h1>Hi, I'm <em>Tilli Saunders!</em></h1>
-
-    <div class="panel"><p>I have two years of experience as a Level Designer working for Moon Active. Over these two years I have worked on multiple games across two different teams, with very different working structures. I believe this has given me invaluable knowledge and experience into how different studios and teams work within the games industry as a whole.</p></div>
-    <div class="panel b"><p>I have taken on responsibilities ranging from cyclical Level Design content, to Lead Level Design ownerships such as A/B Test design and implementation, Blocker/Feature brainstorming and implementation and creation of onboarding (and generic) documentation for onboarding of new team members.</p></div>
-    <div class="panel c"><p>One of my favourite parts of my job is creation of pipeline tools through the use of AI. I enjoy finding, thinking about, and fixing problems or bottlenecks within our workflows so that we can work more efficiently and quickly. This includes full automation of pipelines, to generation of repetitive emails/reports.</p></div>
+    <section class="intro">
+      <span class="tag">Level Designer</span>
+      <h1>Hi, I'm <em>Tilli Saunders!</em></h1>
+      <p>I have two years of experience as a Level Designer at Moon Active, working on multiple games across two teams. I also enjoy building pipeline tools with AI to fix workflow bottlenecks. <a href="cv.html">More on my CV &rarr;</a></p>
+    </section>
 
     <h2 id="projects">Vibe Coding Projects</h2>
-    <div class="grid">
-      <a class="card" href="projects/resona.html"><img class="thumb" src="projects/resona/ui-editor.png?v=2" width="1280" height="820" alt="The Resona editor with a piano roll and parameters panel"><h3>Resona</h3><p>A robotic singing synthesizer with a piano-roll editor, in four languages.</p></a>
-      <a class="card" href="projects/lablings-level-editor.html"><img class="thumb" src="projects/lablings-level-editor/editor-village.png?v=4" width="1440" height="900" alt="The Lablings level editor with a village map"><h3>Lablings Level Editor</h3><p>A tile map editor for my pixel-art game that builds real Godot scenes.</p></a>
+    <div class="pgrid">
+      <a class="pcard teal" href="projects/resona.html">
+        <img src="projects/resona/ui-editor.png?v=2" width="1280" height="820" alt="The Resona editor with a piano roll and parameters panel">
+        <h3>Resona</h3>
+        <p>A robotic singing synthesizer with a piano-roll editor, in four languages.</p>
+        <div class="tags"><span>Python</span><span>Native C DSP</span><span>Desktop app</span></div>
+      </a>
+      <a class="pcard lilac" href="projects/lablings-level-editor.html">
+        <img src="projects/lablings-level-editor/editor-village.png?v=4" width="1440" height="900" alt="The Lablings level editor with a village map">
+        <h3>Lablings Level Editor</h3>
+        <p>A tile map editor for my pixel-art game that builds real Godot scenes.</p>
+        <div class="tags"><span>Level design</span><span>Tools</span><span>Godot</span></div>
+      </a>
     </div>
   </main>
 
