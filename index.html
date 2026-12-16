@@ -36,8 +36,16 @@
       <p>I have two years of experience as a Level Designer at Moon Active, working on multiple games across two teams. I also enjoy building pipeline tools with AI to fix workflow bottlenecks. <a href="cv.html">More on my CV &rarr;</a></p>
     </section>
 
-    <h2 id="level-design">Level Design Work</h2>
-    <div class="pgrid">
+    <div class="carousel" data-carousel>
+      <div class="sec-head">
+        <h2 id="level-design">Level Design Work</h2>
+        <div class="car-nav">
+          <button type="button" class="car-btn" data-dir="-1" aria-label="Previous Level Design Work project"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button type="button" class="car-btn" data-dir="1" aria-label="Next Level Design Work project"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
+      <!-- To add a project, copy a card below and paste it inside the track. The arrows appear automatically. -->
+      <div class="track" tabindex="0" role="region" aria-labelledby="level-design">
       <div class="pcard pink soon">
         <div class="ph">Screenshots coming soon</div>
         <h3>Jelly Busters</h3>
@@ -50,10 +58,19 @@
         <p>Level design case study coming soon.</p>
         <div class="tags"><span>Level design</span></div>
       </div>
+      </div>
     </div>
 
-    <h2 id="projects">Vibe Coding Projects</h2>
-    <div class="pgrid">
+    <div class="carousel" data-carousel>
+      <div class="sec-head">
+        <h2 id="projects">Vibe Coding Projects</h2>
+        <div class="car-nav">
+          <button type="button" class="car-btn" data-dir="-1" aria-label="Previous Vibe Coding project"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button type="button" class="car-btn" data-dir="1" aria-label="Next Vibe Coding project"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
+      <!-- To add a project, copy a card below and paste it inside the track. The arrows appear automatically. -->
+      <div class="track" tabindex="0" role="region" aria-labelledby="projects">
       <a class="pcard teal" href="projects/resona.html">
         <img src="projects/resona/ui-editor.png?v=2" width="1280" height="820" alt="The Resona editor with a piano roll and parameters panel">
         <h3>Resona</h3>
@@ -66,9 +83,11 @@
         <p>A tile map editor for my pixel-art game that builds real Godot scenes.</p>
         <div class="tags"><span>Level design</span><span>Tools</span><span>Godot</span></div>
       </a>
+      </div>
     </div>
   </main>
 
   <footer><div class="wrap">© 2026 Tilli Saunders</div></footer>
+  <script src="carousel.js" defer></script>
 </body>
 </html>

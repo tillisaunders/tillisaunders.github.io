@@ -184,3 +184,27 @@ a:focus-visible, summary:focus-visible, audio:focus-visible { outline: 3px solid
   display: grid; place-items: center; aspect-ratio: 16 / 10; border-radius: 18px;
   background: rgba(255, 255, 255, .55); border: 3px dashed var(--navy); font-weight: 500;
 }
+
+/* Carousel: two cards visible at a time, one on small screens */
+.sec-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin-top: 40px; }
+.home-page .sec-head h2 { margin: 0; }
+.car-nav { display: flex; gap: 10px; }
+.car-nav[hidden] { display: none; }
+.car-btn {
+  display: grid; place-items: center; width: 48px; height: 48px; padding: 0; cursor: pointer;
+  border: 3px solid var(--navy); border-radius: 50%; background: var(--white); color: var(--navy);
+  box-shadow: 3px 3px 0 var(--navy); transition: transform .15s, background .15s;
+}
+.car-btn:hover:not(:disabled) { background: var(--yellow); transform: translateY(-2px); }
+.car-btn:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+.car-btn:disabled { opacity: .35; cursor: default; box-shadow: none; }
+.track {
+  display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 28px) / 2); gap: 28px;
+  overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+  /* padding and negative margin leave room for the card hover tilt */
+  padding: 16px 14px 18px; margin: 4px -14px 8px; scroll-padding: 0 14px;
+}
+.track::-webkit-scrollbar { display: none; }
+.track > .pcard { scroll-snap-align: start; }
+.track:focus-visible { outline: 3px solid var(--navy); outline-offset: -3px; border-radius: 28px; }
+@media (max-width: 700px) { .track { grid-auto-columns: 100%; } }
