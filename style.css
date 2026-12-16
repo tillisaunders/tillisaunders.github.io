@@ -175,3 +175,12 @@ a:focus-visible, summary:focus-visible, audio:focus-visible { outline: 3px solid
   * { transition: none !important; }
   .card:hover, .pcard:hover, .shots a:hover { transform: none; }
 }
+
+/* Level design placeholders */
+.pcard.pink { background: var(--pink); }
+.pcard.yellow { background: var(--yellow); }
+.pcard.soon:hover { transform: none; }
+.pcard .ph {
+  display: grid; place-items: center; aspect-ratio: 16 / 10; border-radius: 18px;
+  background: rgba(255, 255, 255, .55); border: 3px dashed var(--navy); font-weight: 500;
+}
