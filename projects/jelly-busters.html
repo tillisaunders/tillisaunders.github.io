@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jelly Busters · Tilli Saunders">
+  <meta property="og:description" content="Level design for a casual puzzle game: planning, building, tuning and validating the levels players move through.">
+  <meta property="og:url" content="https://tillisaunders.github.io/projects/jelly-busters.html">
+  <meta property="og:image" content="https://tillisaunders.github.io/projects/jelly-busters/thumb.webp">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
+  <meta property="og:image:alt" content="Jelly Busters logo with colourful jelly cubes">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Jelly Busters · Tilli Saunders</title>
+  <meta name="description" content="Level design for a casual puzzle game: planning, building, tuning and validating the levels players move through.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site"><div class="wrap">
+    <a class="brand" href="../index.html">Tilli Netta Saunders<svg class="cat" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path fill="#111" d="M11 9L24 20Q32 17.5 40 20L53 9L55 34Q55 55 32 55Q9 55 9 34Z"/><ellipse cx="22" cy="35" rx="5.8" ry="6.6" fill="#fff"/><ellipse cx="42" cy="35" rx="5.8" ry="6.6" fill="#fff"/><circle cx="23" cy="36.5" r="3" fill="#111"/><circle cx="43" cy="36.5" r="3" fill="#111"/><g fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round"><path d="M13 40L6 37.8M13 43.5H6M13 47L6 49.2M51 40L58 37.8M51 43.5H58M51 47L58 49.2"/></g></svg></a>
+    <nav aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../projects.html" aria-current="page" hidden>Personal Projects</a>
+      <a href="../cv.html">CV</a>
+    </nav>
+  </div></header>
+
+  <main class="wrap">
+    <a class="back" href="../index.html#level-design">← All professional projects</a>
+    <article>
+      <img class="hero" src="jelly-busters/thumb.webp" width="1280" height="720" alt="Jelly Busters title art: the game logo among colourful jelly cubes and a blue character on a skateboard ramp.">
+      <h1>Jelly Busters</h1>
+      <p class="meta">Moon Active · Level Designer · September 2024 – present</p>
+      <div class="tags"><span>Level design</span><span>Difficulty tuning</span><span>QA</span></div>
+      <p class="lead">Level design for a casual puzzle game: building, tuning and validating the levels players move through.</p>
+
+      <h2>From plan to signed-off level</h2>
+      <p>Every level goes through the same six steps. Select a step to see what it involves.</p>
+      <div class="stepper" data-stepper>
+        <div class="step-btns"><button type="button" class="step-btn teal" id="tab1" aria-controls="step1" aria-pressed="false"><span class="n">1</span>Plan</button><button type="button" class="step-btn yellow" id="tab2" aria-controls="step2" aria-pressed="false"><span class="n">2</span>Board design</button><button type="button" class="step-btn pink" id="tab3" aria-controls="step3" aria-pressed="false"><span class="n">3</span>Place obstacles</button><button type="button" class="step-btn lilac" id="tab4" aria-controls="step4" aria-pressed="false"><span class="n">4</span>Configure difficulty</button><button type="button" class="step-btn teal" id="tab5" aria-controls="step5" aria-pressed="false"><span class="n">5</span>Generate and validate</button><button type="button" class="step-btn yellow" id="tab6" aria-controls="step6" aria-pressed="false"><span class="n">6</span>Playtest and review</button></div>
+        <div class="step-panel teal" id="step1" role="region" aria-labelledby="tab1"><div class="big">1</div><div><h3>Plan</h3><p class="lead2">Decide what each level in a sequence should do: its difficulty tier, obstacles and pacing.</p><div class="involves">What this involves</div><ul><li>Difficulty tiers: Easy, Medium, Hard and Super Hard</li><li>Pacing: relief after hard levels, gradual ramps</li></ul></div></div><div class="step-panel yellow" id="step2" role="region" aria-labelledby="tab2"><div class="big">2</div><div><h3>Board design</h3><p class="lead2">Build the board layout. It can be hand-made or generated from artwork.</p><div class="involves">What this involves</div><ul><li>Levers include board size</li><li>Hand-made, or generated from artwork</li></ul></div></div><div class="step-panel pink" id="step3" role="region" aria-labelledby="tab3"><div class="big">3</div><div><h3>Place obstacles</h3><p class="lead2">Add blockers according to the plan, following placement rules for clarity and fairness.</p><div class="involves">What this involves</div><ul><li>Keep clear of board edges</li><li>Avoid conflicts with other obstacles</li><li>Tie placement to the board shape</li></ul></div></div><div class="step-panel lilac" id="step4" role="region" aria-labelledby="tab4"><div class="big">4</div><div><h3>Configure difficulty</h3><p class="lead2">Set the parameters that control how hard a level plays, such as colour count, queue setup, obstacle density and pressure.</p><div class="involves">What this involves</div><ul><li>Colour count, queue setup, obstacle density and pressure</li><li>The same board can be easier or harder through configuration</li></ul></div></div><div class="step-panel teal" id="step5" role="region" aria-labelledby="tab5"><div class="big">5</div><div><h3>Generate and validate</h3><p class="lead2">Produce the final level, then check it automatically.</p><div class="involves">What this involves</div><ul><li>Solvability checks confirm every level can be completed</li><li>Automated play confirms the intended solution works</li></ul></div></div><div class="step-panel yellow" id="step6" role="region" aria-labelledby="tab6"><div class="big">6</div><div><h3>Playtest and review</h3><p class="lead2">Play the levels, adjust and sign off.</p><div class="involves">What this involves</div><ul><li>Manual playtesting confirms the level feels right</li><li>Batch validation: start with a small batch before scaling up</li></ul></div></div>
+      </div>
+
+      <h2>Designing difficulty</h2>
+      <p>Difficulty is designed, not left to chance. Tiers are sequenced for rhythm: gradual ramps, with relief after hard levels.</p>
+      <figure class="chartbox">
+        <svg viewBox="0 0 760 200" width="100%" role="img" aria-label="Illustrative pacing chart: difficulty rises in ramps with easier relief levels after hard ones" class="chart"><line x1="30" y1="170" x2="740" y2="170" stroke="#2a2550" stroke-width="2" opacity=".35"/><polyline points="40,138 85,124 131,111 176,98 221,120 267,102 312,89 357,76 403,107 448,89 493,73 539,58 584,93 629,71 675,53 720,44" fill="none" stroke="#2a2550" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="40" cy="138" r="9" fill="#79e0cf" stroke="#2a2550" stroke-width="3.5"/><circle cx="85" cy="124" r="9" fill="#79e0cf" stroke="#2a2550" stroke-width="3.5"/><circle cx="131" cy="111" r="9" fill="#ffe27a" stroke="#2a2550" stroke-width="3.5"/><circle cx="176" cy="98" r="9" fill="#ffe27a" stroke="#2a2550" stroke-width="3.5"/><circle cx="221" cy="120" r="9" fill="#79e0cf" stroke="#2a2550" stroke-width="3.5"/><circle cx="267" cy="102" r="9" fill="#ffe27a" stroke="#2a2550" stroke-width="3.5"/><circle cx="312" cy="89" r="9" fill="#ffe27a" stroke="#2a2550" stroke-width="3.5"/><circle cx="357" cy="76" r="9" fill="#ff8fb8" stroke="#2a2550" stroke-width="3.5"/><circle cx="403" cy="107" r="9" fill="#ffe27a" stroke="#2a2550" stroke-width="3.5"/><circle cx="448" cy="89" r="9" fill="#ffe27a" stroke="#2a2550" stroke-width="3.5"/><circle cx="493" cy="73" r="9" fill="#ff8fb8" stroke="#2a2550" stroke-width="3.5"/><circle cx="539" cy="58" r="9" fill="#cdbcff" stroke="#2a2550" stroke-width="3.5"/><circle cx="584" cy="93" r="9" fill="#ffe27a" stroke="#2a2550" stroke-width="3.5"/><circle cx="629" cy="71" r="9" fill="#ff8fb8" stroke="#2a2550" stroke-width="3.5"/><circle cx="675" cy="53" r="9" fill="#cdbcff" stroke="#2a2550" stroke-width="3.5"/><circle cx="720" cy="44" r="9" fill="#cdbcff" stroke="#2a2550" stroke-width="3.5"/><text x="176" y="76" font-size="17" font-weight="500" fill="#2a2550" text-anchor="middle">gradual ramp</text><text x="403" y="143" font-size="17" font-weight="500" fill="#2a2550" text-anchor="middle">relief level</text></svg>
+        <div class="legend"><span><i class="teal"></i>Easy</span><span><i class="yellow"></i>Medium</span><span><i class="pink"></i>Hard</span><span><i class="lilac"></i>Super Hard</span></div>
+        <figcaption>Illustrative diagram of the idea, not real game data.</figcaption>
+      </figure>
+
+      <h2>Obstacles</h2>
+      <p>Obstacles are kept <strong>readable</strong>, <strong>fair</strong> and <strong>placed with intent</strong>, so that a hard level feels challenging rather than confusing.</p>
+
+      <div class="two">
+        <div><h2>Quality assurance</h2>
+          <ul><li>Solvability checks</li><li>Automated play</li><li>Manual playtesting</li><li>Batch validation, starting small</li></ul></div>
+        <div><h2>Iteration</h2>
+          <ul><li>Review performance after release</li><li>Change one thing at a time</li><li>Adjust, or replace a level</li><li>Test larger changes with controlled experiments</li></ul></div>
+      </div>
+
+      <h2>Principles</h2>
+      <div class="principles"><span class="teal">1 · Player experience first</span><span class="yellow">2 · Intentional difficulty</span><span class="pink">3 · Validate before shipping</span><span class="lilac">4 · Start small, then scale</span><span class="teal">5 · Keep work reproducible</span></div>
+    </article>
+  </main>
+
+  <footer><div class="wrap">© 2026 Tilli Saunders</div></footer>
+  <script src="../stepper.js" defer></script>
+</body>
+</html>
