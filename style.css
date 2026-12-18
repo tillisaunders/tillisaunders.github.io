@@ -208,3 +208,6 @@ a:focus-visible, summary:focus-visible, audio:focus-visible { outline: 3px solid
 .track > .pcard { scroll-snap-align: start; }
 .track:focus-visible { outline: 3px solid var(--navy); outline-offset: -3px; border-radius: 28px; }
 @media (max-width: 700px) { .track { grid-auto-columns: 100%; } }
+
+/* Cat logo next to the name */
+.brand .cat { width: 1.15em; height: 1.15em; vertical-align: -.2em; margin-left: .12em; }
