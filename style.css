@@ -213,7 +213,6 @@ a:focus-visible, summary:focus-visible, audio:focus-visible { outline: 3px solid
 .brand .cat { width: 1.15em; height: 1.15em; vertical-align: -.2em; margin-left: .12em; }
 
 /* Case study page: step-by-step */
-article img.hero { display: block; width: 100%; height: auto; border-radius: 28px; box-shadow: 10px 10px 0 var(--navy); margin: 22px 0 8px; }
 .step-btns { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 22px; }
 .step-btn {
   display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 6px 20px 6px 8px; cursor: pointer;
